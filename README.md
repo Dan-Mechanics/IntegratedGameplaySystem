@@ -1,7 +1,7 @@
 # IntegratedGameplaySystem
 
 Conventions: https://github.com/Dan-Mechanics/IntegratedGameplaySystem/blob/main/Conventions.cs \
-Activity Diagram:
+Activity diagram:
 ![UML IMAGE.](https://github.com/Dan-Mechanics/IntegratedGameplaySystem/blob/release/UML/activity_diagram.png)
 
 # UML
